@@ -67,6 +67,8 @@
   line-height: 0.95;
   max-width: 10ch;
 }
+.hero__main { min-width: 0;
+}
 .hero__intro {
   margin-top: var(--space-m);
   font-size: var(--step-1);
