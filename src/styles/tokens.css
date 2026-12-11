@@ -1,0 +1,36 @@
+/*
+  Designtokens. Paletten utgår från engstrandagency.com och AI-First Marketing Playbook:
+  mörk botten, sand (#B9A48F) och koppar (#997768). Koppar ljusas upp till #C99A80
+  för att klara kontrastkravet mot mörk botten. Kontrastvärden mot --ink står bredvid.
+*/
+:root {
+  --ink: #1a1714;          /* bakgrund */
+  --ink-raised: #24201c;   /* upphöjda ytor */
+  --line: #3d362f;         /* linjer, ej text */
+  --paper: #eee7dd;        /* brödtext, 14.5:1 */
+  --sand: #b9a48f;         /* varumärke, 7.4:1 */
+  --dust: #a39686;         /* sekundär text, 6.2:1 */
+  --copper: #c99a80;       /* luckor, 7.1:1 */
+
+  --font-display: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --font-body: 'Source Serif 4', ui-serif, Georgia, serif;
+
+  /* Typskala, kvart (1.25) från 1.125rem bas */
+  --step--1: 0.9rem;
+  --step-0: 1.125rem;
+  --step-1: 1.40625rem;
+  --step-2: 1.758rem;
+  --step-3: 2.197rem;
+  --step-4: clamp(2.6rem, 9vw, 5.6rem);
+
+  --measure: 36rem;
+  --page: 72rem;
+  --gutter: clamp(1.25rem, 5vw, 3rem);
+  --space-s: 0.75rem;
+  --space-m: 1.5rem;
+  --space-l: 3rem;
+  --space-xl: clamp(4rem, 10vw, 7.5rem);
+
+  --radius: 3px;
+  --focus: 0 0 0 3px var(--ink), 0 0 0 5px var(--paper);
+}
