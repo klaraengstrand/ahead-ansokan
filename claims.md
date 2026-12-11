@@ -28,7 +28,7 @@ Status: `OK` = källa finns och formuleringen stämmer. `Granska` = Klara behöv
 | C13 | Sidan är byggd med Claude Code. Jag bestämde innehåll, gränser och design och granskade resultatet. Koden skrev AI. | Bygget (modul F) | Granska |
 | C14 | Ett tidigare exempel byggt med Claude: en strategi för LinkedIn för konsulter (länk). | Klara-svar 5 | OK |
 | C15 | Sidan är skriven i React och TypeScript, byggd med Vite och testad med Vitest och Playwright. | Repot | OK |
-| C16 | Sidan är statisk, ligger på Cloudflare Pages och har säkerhetsheaders, noindex och inga spårare. | Repot, `public/_headers` | Granska efter fas 3 (headers verifieras) |
+| C16 | Sidan är statisk, ligger på Cloudflare Pages och har säkerhetsheaders, noindex och inga spårare. | Repot, `public/_headers`, verifierat live med securityheaders.com (A+) 11 dec 2026 | OK |
 | C17 | Jag valde bort live-anrop till AI, inloggning och databas för att hålla nere kostnad, risk och missbruk. | Briefen (Klaras beslut) | OK |
 | C18 | I GPT-projekten har vi alltid haft en dialog med teamen om vilken information som får delas och inte. | Klara-svar 4 | OK |
 | C19 | Jag testar en GPT i flera varianter innan den går live. | Klara-svar 3 | OK |

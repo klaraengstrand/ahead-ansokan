@@ -1,12 +1,5 @@
-import { cvHref } from '../content/site';
+import { contact, cvHref } from '../content/site';
 
-export const contact = {
-  email: 'klara.engstrand@gmail.com',
-  phone: '+46 72 500 19 21',
-  phoneHref: 'tel:+46725001921',
-  site: 'https://www.engstrandagency.com',
-  linkedin: null as string | null,
-};
 
 export function Contact() {
   return (

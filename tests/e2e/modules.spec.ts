@@ -40,6 +40,7 @@ test('mognadstestet ger nivå och tre steg', async ({ page }, info) => {
 
 test('tangentbord: skip-länk och fokus syns', async ({ page }) => {
   await page.goto('/');
+  await expect(page.getByRole('heading', { level: 1 })).toBeVisible();
   await page.keyboard.press('Tab');
   await expect(page.getByRole('link', { name: 'Hoppa till innehållet' })).toBeFocused();
 });

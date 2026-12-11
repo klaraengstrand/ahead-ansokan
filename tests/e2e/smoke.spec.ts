@@ -14,3 +14,11 @@ test('sidan laddar utan konsolfel och tas en skärmdump av', async ({ page }, in
   await page.screenshot({ path: `screenshots/${info.project.name}-full.png`, fullPage: true });
   expect(errors).toEqual([]);
 });
+
+test('utskriftsversionen visar alla krav utfällda', async ({ page }, info) => {
+  test.skip(info.project.name !== 'desktop-1280');
+  await page.goto('/');
+  await page.emulateMedia({ media: 'print' });
+  await expect(page.locator('.req__panel').first()).toBeVisible();
+  await page.pdf({ path: 'screenshots/utskrift.pdf' }).catch(() => undefined);
+});

@@ -1,0 +1,13 @@
+/* Utskriftsvänlig version: ljus bakgrund, alla krav utfällda, inga interaktiva kontroller. */
+@media print {
+  :root { --ink: #fff; --ink-raised: #fff; --paper: #111; --dust: #444; --sand: #5a4a3a; --copper: #7a4a33; --line: #bbb; }
+  html, body { background: #fff; color: #111; font-size: 11pt; }
+  .site-header, .skip-link, .hero__grain, .hero__actions, .hero__ledger, .req__filters, .req__link,
+  .req__chevron, .segmented, .maturity__result, .site-footer, #bygget .pending { display: none !important; }
+  .req__panel[hidden] { display: block !important; }
+  .section { padding-block: 1.5rem 0; break-inside: auto; }
+  .req__row, .timeline__phase, .roi__tool { break-inside: avoid; }
+  .hero { padding-block: 0 1rem; }
+  a { color: #111; }
+  .contact__list a[href^='mailto:']::after, .contact__list a[href^='tel:']::after { content: ''; }
+}

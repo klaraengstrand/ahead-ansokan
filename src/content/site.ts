@@ -28,3 +28,11 @@ export const nav = [
 ] as const;
 
 export const cvHref = '/klara-engstrand-cv.pdf';
+
+export const contact = {
+  email: 'klara.engstrand@gmail.com',
+  phone: '+46 72 500 19 21',
+  phoneHref: 'tel:+46725001921',
+  site: 'https://www.engstrandagency.com',
+  linkedin: null as string | null,
+};
